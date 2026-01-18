@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+
+    <!-- Instant redirect -->
+    <meta http-equiv="refresh" content="0; url=https://tutku.orkun.duman.me/" />
+
+    <!-- SEO hint -->
+    <link rel="canonical" href="https://tutku.orkun.duman.me/" />
+
+    <!-- JS fallback (keeps path + query) -->
+    <script>
+      (function () {
+        var target = "https://tutku.orkun.duman.me" + window.location.pathname + window.location.search + window.location.hash;
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      Redirecting to
+      <a href="https://tutku.orkun.duman.me">tutku.orkun.duman.me</a>…
+    </p>
+  </body>
+</html>
